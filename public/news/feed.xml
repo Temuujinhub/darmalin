@@ -6,12 +6,20 @@
     <atom:link href="https://dar-rimal.ae/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily brief on crude oil, diesel and refined products: prices, supply and policy from official and primary sources.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:30:29 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:57:55 GMT</lastBuildDate>
     <image>
       <url>https://dar-rimal.ae/img/logo-512.png</url>
       <title>Dar Al Rimal: daily fuel market news</title>
       <link>https://dar-rimal.ae/news/</link>
     </image>
+    <item>
+      <title>EU naval force boards suspected Russian shadow fleet tanker in Arabian Sea</title>
+      <link>https://dar-rimal.ae/news/2026-12-02-eu-naval-force-boards-suspected-russian-shadow-fleet-tanker</link>
+      <guid isPermaLink="true">https://dar-rimal.ae/news/2026-12-02-eu-naval-force-boards-suspected-russian-shadow-fleet-tanker</guid>
+      <pubDate>Tue, 01 Dec 2026 21:57:55 GMT</pubDate>
+      <category>Trade</category>
+      <description>EU operation EUNAVFOR ATALANTA carried out its first boarding of a suspected Russian shadow fleet tanker in the Arabian Sea on 1 December, Kaja Kallas said.</description>
+    </item>
     <item>
       <title>China cuts gasoline and diesel prices by 440 and 425 yuan a tonne from 26 November</title>
       <link>https://dar-rimal.ae/news/2026-12-01-china-cuts-gasoline-and-diesel-prices-by-440-and-425-yuan-a</link>
