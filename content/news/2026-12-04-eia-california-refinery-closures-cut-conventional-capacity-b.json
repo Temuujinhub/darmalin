@@ -1,0 +1,53 @@
+{
+  "entry": {
+    "slug": "2026-12-04-eia-california-refinery-closures-cut-conventional-capacity-b",
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-04T03:30:28.018Z",
+    "headline": "EIA: California refinery closures cut conventional capacity by about 17% since early 2025",
+    "summary": "California's conventional refining capacity has fallen by about 17% since the start of 2025 after two closures, raising reliance on gasoline and jet fuel imports, the EIA said.",
+    "tag": "Supply",
+    "url": "/news/2026-12-04-eia-california-refinery-closures-cut-conventional-capacity-b",
+    "region": "US",
+    "sourceId": "us-eia-today",
+    "source": {
+      "name": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+      "published": "2026-11-30"
+    },
+    "images": [
+      {
+        "src": "/news/img/2026-12-04-eia-california-refinery-closures-cut-conventional-capacity-b-card.jpg",
+        "width": 1200,
+        "height": 675,
+        "alt": "EIA: California refinery closures cut conventional capacity by about 17% since early 2025",
+        "caption": "",
+        "creditLabel": "Graphic:",
+        "creditName": "Dar Al Rimal",
+        "creditUrl": ""
+      }
+    ],
+    "cardImage": "/news/img/2026-12-04-eia-california-refinery-closures-cut-conventional-capacity-b-card.jpg",
+    "cardImageAlt": "EIA: California refinery closures cut conventional capacity by about 17% since early 2025",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  "article": {
+    "headline": "EIA: California refinery closures cut conventional capacity by about 17% since early 2025",
+    "summary": "California's conventional refining capacity has fallen by about 17% since the start of 2025 after two closures, raising reliance on gasoline and jet fuel imports, the EIA said.",
+    "paragraphs": [
+      "California remains the anchor of the transportation fuels market on the US West Coast, known as PADD 5, but its refining base is shrinking, according to the U.S. Energy Information Administration (EIA), which examined the region in a recently released study on West Coast Transportation Fuel Markets.",
+      "The EIA said California is the second-largest US consumer of motor gasoline and distillate fuel oil after Texas, and the largest consumer of jet fuel. In 2024 the state used almost one in every 10 gallons of gasoline and more than one in every 10 gallons of jet fuel consumed in the United States.",
+      "State policy has made California a leader in renewable transport fuels. Under the Low Carbon Fuel Standard, the Cap-and-Invest programs and the federal Renewable Fuel Standard, biomass-based diesel made up 68% of California's distillate consumption in 2024, with petroleum-based distillate at 32%, the agency said. Elsewhere in the country, biomass-based diesel accounted for less than 5% of distillate use.",
+      "As of early 2026, California has 11 operating refineries with combined atmospheric crude distillation capacity of around 1.4 million barrels per calendar day, concentrated in the San Francisco Bay Area and Los Angeles area. According to the EIA, in-state capacity has declined over the past decade as plants close or convert to renewable diesel, and the closure of two refineries since the start of 2025 has cut conventional refining capacity by about 17%.",
+      "These closures have increased California's dependence on imported motor gasoline and jet fuel, while the state is increasingly becoming a net exporter of petroleum distillate as biomass-based diesel displaces it, the EIA said.",
+      "California also supplies Nevada and Arizona, which have virtually no internal transportation fuel refining, through an extensive pipeline network, and receives some marine shipments from Pacific Northwest refineries. Because the state is the main supply source for its neighbours, the EIA noted that refinery contractions and unplanned outages in California reverberate across the West Coast."
+    ],
+    "key_figures": [
+      "California refineries: 11 operating, ~1.4 million b/cd crude distillation capacity (early 2026)",
+      "Conventional refining capacity: down about 17% since start of 2025",
+      "Biomass-based diesel: 68% of California distillate consumption (2024)",
+      "US gasoline consumption share: almost 1 in 10 gallons (2024)"
+    ],
+    "tag": "Supply"
+  }
+}

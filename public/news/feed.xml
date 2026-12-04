@@ -6,12 +6,20 @@
     <atom:link href="https://dar-rimal.ae/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily brief on crude oil, diesel and refined products: prices, supply and policy from official and primary sources.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:08:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:30:28 GMT</lastBuildDate>
     <image>
       <url>https://dar-rimal.ae/img/logo-512.png</url>
       <title>Dar Al Rimal: daily fuel market news</title>
       <link>https://dar-rimal.ae/news/</link>
     </image>
+    <item>
+      <title>EIA: California refinery closures cut conventional capacity by about 17% since early 2025</title>
+      <link>https://dar-rimal.ae/news/2026-12-04-eia-california-refinery-closures-cut-conventional-capacity-b</link>
+      <guid isPermaLink="true">https://dar-rimal.ae/news/2026-12-04-eia-california-refinery-closures-cut-conventional-capacity-b</guid>
+      <pubDate>Fri, 04 Dec 2026 03:30:28 GMT</pubDate>
+      <category>Supply</category>
+      <description>California&apos;s conventional refining capacity has fallen by about 17% since the start of 2025 after two closures, raising reliance on gasoline and jet fuel imports, the EIA said.</description>
+    </item>
     <item>
       <title>Mongolia launches Korea-funded pilot to build fuel supply reporting and monitoring system</title>
       <link>https://dar-rimal.ae/news/2026-12-03-mongolia-launches-korea-funded-pilot-to-build-fuel-supply-re</link>
