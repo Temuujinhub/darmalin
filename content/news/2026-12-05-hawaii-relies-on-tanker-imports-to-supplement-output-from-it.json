@@ -1,0 +1,53 @@
+{
+  "entry": {
+    "slug": "2026-12-05-hawaii-relies-on-tanker-imports-to-supplement-output-from-it",
+    "date": "2026-12-05",
+    "publishedAt": "2026-12-05T03:30:26.026Z",
+    "headline": "Hawaii relies on tanker imports to supplement output from its sole refinery, EIA says",
+    "summary": "Hawaii's only refinery, Par Hawaii, meets about 40% of state jet fuel demand, leaving the islands reliant on imports mainly from South Korea, according to the EIA.",
+    "tag": "Supply",
+    "url": "/news/2026-12-05-hawaii-relies-on-tanker-imports-to-supplement-output-from-it",
+    "region": "US",
+    "sourceId": "us-eia-today",
+    "source": {
+      "name": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+      "published": "2026-12-01"
+    },
+    "images": [
+      {
+        "src": "/news/img/2026-12-05-hawaii-relies-on-tanker-imports-to-supplement-output-from-it-card.jpg",
+        "width": 1200,
+        "height": 675,
+        "alt": "Hawaii relies on tanker imports to supplement output from its sole refinery, EIA says",
+        "caption": "",
+        "creditLabel": "Graphic:",
+        "creditName": "Dar Al Rimal",
+        "creditUrl": ""
+      }
+    ],
+    "cardImage": "/news/img/2026-12-05-hawaii-relies-on-tanker-imports-to-supplement-output-from-it-card.jpg",
+    "cardImageAlt": "Hawaii relies on tanker imports to supplement output from its sole refinery, EIA says",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  "article": {
+    "headline": "Hawaii relies on tanker imports to supplement output from its sole refinery, EIA says",
+    "summary": "Hawaii's only refinery, Par Hawaii, meets about 40% of state jet fuel demand, leaving the islands reliant on imports mainly from South Korea, according to the EIA.",
+    "paragraphs": [
+      "Hawaii depends heavily on maritime shipments of crude oil and transportation fuels, especially jet fuel, because of its limited refining capacity and geographic isolation, according to the U.S. Energy Information Administration (EIA). Tankers and barges also carry fuel between the islands, as no pipelines link them.",
+      "The state's only refinery, Par Hawaii, has atmospheric crude distillation capacity of 93,500 barrels per calendar day, the EIA said. It supplies about 60% of Hawaii's gasoline demand, nearly all of its distillate demand and about 40% of its jet fuel demand. The plant also produces heavy residual fuels for power generation; petroleum-fired plants account for more than two-thirds of the state's utility-scale electricity.",
+      "Hawaii produces no crude oil of its own. Crude arrives by tanker, including foreign imports and domestic cargoes from Alaska's North Slope, and is discharged through a single-point mooring about 1.5 miles offshore near Barbers Point on Oahu, which is connected by floating hoses and undersea pipelines to the refinery and storage system.",
+      "From the refinery, products move by pipeline to bulk storage in Honolulu and to Daniel K. Inouye International Airport. Barges carry products from Oahu to terminals on the other islands, from where they are delivered by truck.",
+      "Jet fuel demand is relatively large for the state's size and population. In 2024, Par Hawaii produced 19,000 barrels per day of jet fuel, more than its output of either gasoline or distillate fuel oil, yet this covered only about 40% of consumption, the EIA said. Jet fuel imports came primarily from South Korea, with smaller volumes from elsewhere in PADD 5.",
+      "Gasoline supply is also supplemented by tanker imports from South Korea and Japan and by shipments from other parts of the United States. The EIA covers Hawaii alongside the wider West Coast region in its recently released West Coast Transportation Fuels Markets report."
+    ],
+    "key_figures": [
+      "Par Hawaii crude distillation capacity: 93,500 b/cd",
+      "Par Hawaii jet fuel output: 19,000 b/d in 2024",
+      "Refinery share of state jet fuel demand: about 40%",
+      "Refinery share of state gasoline demand: about 60%"
+    ],
+    "tag": "Supply"
+  }
+}

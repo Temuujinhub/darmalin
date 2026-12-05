@@ -1,5 +1,25 @@
 [
   {
+    "slug": "2026-12-05-hawaii-relies-on-tanker-imports-to-supplement-output-from-it",
+    "date": "2026-12-05",
+    "publishedAt": "2026-12-05T03:30:26.026Z",
+    "headline": "Hawaii relies on tanker imports to supplement output from its sole refinery, EIA says",
+    "summary": "Hawaii's only refinery, Par Hawaii, meets about 40% of state jet fuel demand, leaving the islands reliant on imports mainly from South Korea, according to the EIA.",
+    "tag": "Supply",
+    "url": "/news/2026-12-05-hawaii-relies-on-tanker-imports-to-supplement-output-from-it",
+    "region": "US",
+    "sourceId": "us-eia-today",
+    "source": {
+      "name": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+      "published": "2026-12-01"
+    },
+    "cardImage": "/news/img/2026-12-05-hawaii-relies-on-tanker-imports-to-supplement-output-from-it-card.jpg",
+    "cardImageAlt": "Hawaii relies on tanker imports to supplement output from its sole refinery, EIA says",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  {
     "slug": "2026-12-04-eia-california-refinery-closures-cut-conventional-capacity-b",
     "date": "2026-12-04",
     "publishedAt": "2026-12-04T03:30:28.018Z",
