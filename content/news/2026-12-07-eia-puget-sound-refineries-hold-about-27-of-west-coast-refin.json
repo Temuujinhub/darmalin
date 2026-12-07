@@ -1,0 +1,53 @@
+{
+  "entry": {
+    "slug": "2026-12-07-eia-puget-sound-refineries-hold-about-27-of-west-coast-refin",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T14:14:03.482Z",
+    "headline": "EIA: Puget Sound refineries hold about 27% of West Coast refining capacity",
+    "summary": "The five Pacific Northwest refineries on Washington's Puget Sound have about 650,000 b/cd of distillation capacity, roughly 27% of the West Coast total, according to the EIA.",
+    "tag": "Supply",
+    "url": "/news/2026-12-07-eia-puget-sound-refineries-hold-about-27-of-west-coast-refin",
+    "region": "US",
+    "sourceId": "us-eia-today",
+    "source": {
+      "name": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "published": "2026-12-07"
+    },
+    "images": [
+      {
+        "src": "/news/img/2026-12-07-eia-puget-sound-refineries-hold-about-27-of-west-coast-refin-card.jpg",
+        "width": 1200,
+        "height": 675,
+        "alt": "EIA: Puget Sound refineries hold about 27% of West Coast refining capacity",
+        "caption": "",
+        "creditLabel": "Graphic:",
+        "creditName": "Dar Al Rimal",
+        "creditUrl": ""
+      }
+    ],
+    "cardImage": "/news/img/2026-12-07-eia-puget-sound-refineries-hold-about-27-of-west-coast-refin-card.jpg",
+    "cardImageAlt": "EIA: Puget Sound refineries hold about 27% of West Coast refining capacity",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  "article": {
+    "headline": "EIA: Puget Sound refineries hold about 27% of West Coast refining capacity",
+    "summary": "The five Pacific Northwest refineries on Washington's Puget Sound have about 650,000 b/cd of distillation capacity, roughly 27% of the West Coast total, according to the EIA.",
+    "paragraphs": [
+      "The Pacific Northwest (PNW) is one of the most important refining centres on the US West Coast, according to the U.S. Energy Information Administration (EIA). It supplies gasoline, distillate fuel oil and jet fuel to Washington and Oregon and to other West Coast states.",
+      "The EIA said the region's five refineries are all located along Washington's Puget Sound. Their combined atmospheric distillation capacity is around 650,000 barrels per calendar day, about 27% of total refining capacity on the West Coast, which is also known as Petroleum Administration for Defense District 5 (PADD 5).",
+      "According to the agency, PNW refineries produce more gasoline, distillate and jet fuel than the region consumes. Most of this supply moves by pipeline. The EIA described the 400-mile Olympic Pipeline as the backbone of the regional fuel supply chain. It runs from the Ferndale-Anacortes refinery cluster in northwestern Washington south to Portland, Oregon, and serves the Seattle and Tacoma areas, including Seattle-Tacoma International Airport. From Portland, the Kinder Morgan SFPP Oregon Line links the eight bulk terminals of the Portland Terminal Cluster and carries product south to Eugene, with a spur to Portland International Airport.",
+      "Eastern Oregon and Washington are supplied partly by barges moving upstream on the Columbia River to terminals in Pasco, Washington, where tanker trucks take over. These areas also receive product from Rocky Mountain (PADD 4) refineries via the Yellowstone Pipeline and the Northwest Products Pipeline.",
+      "The EIA said these inter-PADD flows, combined with Puget Sound output, leave the PNW with more transportation fuel than it needs. As a result, the region ships fuel by marine vessel to other West Coast states, mainly California and Alaska. It also exports fuel to other countries, primarily elsewhere in the Americas, particularly Canada and Mexico.",
+      "The agency said more detail on the region's supply, consumption and distribution infrastructure is available in its recently released West Coast Transportation Fuels Markets report."
+    ],
+    "key_figures": [
+      "PNW refineries: 5, all on Puget Sound, Washington",
+      "Combined atmospheric distillation capacity: around 650,000 b/cd",
+      "Share of West Coast (PADD 5) refining capacity: about 27%",
+      "Olympic Pipeline length: 400 miles"
+    ],
+    "tag": "Supply"
+  }
+}

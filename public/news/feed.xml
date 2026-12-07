@@ -6,12 +6,20 @@
     <atom:link href="https://dar-rimal.ae/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily brief on crude oil, diesel and refined products: prices, supply and policy from official and primary sources.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:30:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:14:03 GMT</lastBuildDate>
     <image>
       <url>https://dar-rimal.ae/img/logo-512.png</url>
       <title>Dar Al Rimal: daily fuel market news</title>
       <link>https://dar-rimal.ae/news/</link>
     </image>
+    <item>
+      <title>EIA: Puget Sound refineries hold about 27% of West Coast refining capacity</title>
+      <link>https://dar-rimal.ae/news/2026-12-07-eia-puget-sound-refineries-hold-about-27-of-west-coast-refin</link>
+      <guid isPermaLink="true">https://dar-rimal.ae/news/2026-12-07-eia-puget-sound-refineries-hold-about-27-of-west-coast-refin</guid>
+      <pubDate>Mon, 07 Dec 2026 14:14:03 GMT</pubDate>
+      <category>Supply</category>
+      <description>The five Pacific Northwest refineries on Washington&apos;s Puget Sound have about 650,000 b/cd of distillation capacity, roughly 27% of the West Coast total, according to the EIA.</description>
+    </item>
     <item>
       <title>Hawaii relies on tanker imports to supplement output from its sole refinery, EIA says</title>
       <link>https://dar-rimal.ae/news/2026-12-05-hawaii-relies-on-tanker-imports-to-supplement-output-from-it</link>

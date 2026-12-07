@@ -1,5 +1,25 @@
 [
   {
+    "slug": "2026-12-07-eia-puget-sound-refineries-hold-about-27-of-west-coast-refin",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T14:14:03.482Z",
+    "headline": "EIA: Puget Sound refineries hold about 27% of West Coast refining capacity",
+    "summary": "The five Pacific Northwest refineries on Washington's Puget Sound have about 650,000 b/cd of distillation capacity, roughly 27% of the West Coast total, according to the EIA.",
+    "tag": "Supply",
+    "url": "/news/2026-12-07-eia-puget-sound-refineries-hold-about-27-of-west-coast-refin",
+    "region": "US",
+    "sourceId": "us-eia-today",
+    "source": {
+      "name": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "published": "2026-12-07"
+    },
+    "cardImage": "/news/img/2026-12-07-eia-puget-sound-refineries-hold-about-27-of-west-coast-refin-card.jpg",
+    "cardImageAlt": "EIA: Puget Sound refineries hold about 27% of West Coast refining capacity",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  {
     "slug": "2026-12-05-hawaii-relies-on-tanker-imports-to-supplement-output-from-it",
     "date": "2026-12-05",
     "publishedAt": "2026-12-05T03:30:26.026Z",
