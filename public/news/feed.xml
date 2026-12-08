@@ -6,12 +6,20 @@
     <atom:link href="https://dar-rimal.ae/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily brief on crude oil, diesel and refined products: prices, supply and policy from official and primary sources.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:14:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:30:28 GMT</lastBuildDate>
     <image>
       <url>https://dar-rimal.ae/img/logo-512.png</url>
       <title>Dar Al Rimal: daily fuel market news</title>
       <link>https://dar-rimal.ae/news/</link>
     </image>
+    <item>
+      <title>China cuts crude imports 15.1% as domestic output hits records amid Hormuz disruption</title>
+      <link>https://dar-rimal.ae/news/2026-12-08-china-cuts-crude-imports-15-1-as-domestic-output-hits-record</link>
+      <guid isPermaLink="true">https://dar-rimal.ae/news/2026-12-08-china-cuts-crude-imports-15-1-as-domestic-output-hits-record</guid>
+      <pubDate>Tue, 08 Dec 2026 03:30:28 GMT</pubDate>
+      <category>Supply</category>
+      <description>China imported around 400 million tonnes of crude in the first 10 months of 2026, down 15.1% year on year, while domestic oil and gas output reached record highs, Xinhua reported.</description>
+    </item>
     <item>
       <title>EIA: Puget Sound refineries hold about 27% of West Coast refining capacity</title>
       <link>https://dar-rimal.ae/news/2026-12-07-eia-puget-sound-refineries-hold-about-27-of-west-coast-refin</link>

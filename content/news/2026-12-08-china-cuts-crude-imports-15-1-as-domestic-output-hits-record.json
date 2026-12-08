@@ -1,0 +1,53 @@
+{
+  "entry": {
+    "slug": "2026-12-08-china-cuts-crude-imports-15-1-as-domestic-output-hits-record",
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-08T03:30:28.560Z",
+    "headline": "China cuts crude imports 15.1% as domestic output hits records amid Hormuz disruption",
+    "summary": "China imported around 400 million tonnes of crude in the first 10 months of 2026, down 15.1% year on year, while domestic oil and gas output reached record highs, Xinhua reported.",
+    "tag": "Supply",
+    "url": "/news/2026-12-08-china-cuts-crude-imports-15-1-as-domestic-output-hits-record",
+    "region": "CN",
+    "sourceId": "cn-xinhua-business",
+    "source": {
+      "name": "Xinhua",
+      "url": "https://english.news.cn/20261207/f6dc23c0e9e446d78be5b7b1c2adb4d4/c.html",
+      "published": "2026-12-07"
+    },
+    "images": [
+      {
+        "src": "/news/img/2026-12-08-china-cuts-crude-imports-15-1-as-domestic-output-hits-record-card.jpg",
+        "width": 1200,
+        "height": 675,
+        "alt": "China cuts crude imports 15.1% as domestic output hits records amid Hormuz disruption",
+        "caption": "",
+        "creditLabel": "Graphic:",
+        "creditName": "Dar Al Rimal",
+        "creditUrl": ""
+      }
+    ],
+    "cardImage": "/news/img/2026-12-08-china-cuts-crude-imports-15-1-as-domestic-output-hits-record-card.jpg",
+    "cardImageAlt": "China cuts crude imports 15.1% as domestic output hits records amid Hormuz disruption",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  "article": {
+    "headline": "China cuts crude imports 15.1% as domestic output hits records amid Hormuz disruption",
+    "summary": "China imported around 400 million tonnes of crude in the first 10 months of 2026, down 15.1% year on year, while domestic oil and gas output reached record highs, Xinhua reported.",
+    "paragraphs": [
+      "China has kept domestic fuel supplies broadly stable and limited retail price increases despite the global oil crisis, Xinhua reported on 7 December. It cited lower crude imports, record domestic production and temporary pricing measures.",
+      "According to the International Energy Agency's World Energy Outlook 2026, disruptions to flows through the Strait of Hormuz had caused cumulative Middle East supply losses of 2.8 billion barrels of oil and 60 billion cubic meters of natural gas by the end of October. Xinhua said Chinese gasoline prices rose 7.3 percent year on year in the first three quarters. Over the same period, the average price of Brent crude futures was up 27.1 percent.",
+      "The National Development and Reform Commission (NDRC) applied temporary measures within the existing fuel pricing framework. On 30 October, retail gasoline and diesel prices rose by 345 yuan and 335 yuan per tonne. Under the standard mechanism, the increases would have been 440 yuan and 420 yuan.",
+      "Customs data showed that China, which usually imports around 70 percent of its crude needs, brought in around 400 million tonnes of crude oil in the first 10 months of 2026, down 15.1 percent year on year. The National Bureau of Statistics said major industrial enterprises produced 164.6 million tonnes of crude oil and 196.7 billion cubic meters of natural gas in the first three quarters. Both figures were record highs for the period.",
+      "On the demand side, the IEA estimated that China's electric vehicle fleet displaced the equivalent of around 1.5 million barrels per day of road transport fuel demand in the second quarter. Xinhua reported that oil's share of total energy consumption fell from 18.9 percent in 2020 to 18.2 percent in 2025. For the winter heating season, more than 200 billion cubic meters of natural gas have been secured, and underground storage has been filled as planned.",
+      "The IEA named the substantial reduction in Chinese crude imports as one of the factors that helped cushion the global supply shock. The agency said the crisis shows the need to address underlying vulnerabilities through sustained investment, diversification, efficiency and innovation."
+    ],
+    "key_figures": [
+      "China crude imports: ~400 million tonnes, Jan-Oct 2026, -15.1% y/y",
+      "China crude output: 164.6 million tonnes, first three quarters 2026 (record)",
+      "Retail price rise on 30 October: gasoline +345 yuan/t, diesel +335 yuan/t",
+      "Hormuz-related losses: 2.8 billion barrels of oil, to end-October (IEA)"
+    ],
+    "tag": "Supply"
+  }
+}
