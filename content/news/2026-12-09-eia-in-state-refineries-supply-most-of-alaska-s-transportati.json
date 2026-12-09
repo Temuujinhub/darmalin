@@ -1,0 +1,48 @@
+{
+  "entry": {
+    "slug": "2026-12-09-eia-in-state-refineries-supply-most-of-alaska-s-transportati",
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-09T17:22:51.948Z",
+    "headline": "EIA: In-state refineries supply most of Alaska's transportation fuels",
+    "summary": "Most transportation fuel used in Alaska comes from refineries within the state, with marine cargoes from Washington and California and imports from Canada adding supply, according to the EIA.",
+    "tag": "Supply",
+    "url": "/news/2026-12-09-eia-in-state-refineries-supply-most-of-alaska-s-transportati",
+    "region": "US",
+    "sourceId": "us-eia-today",
+    "source": {
+      "name": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "published": "2026-12-09"
+    },
+    "images": [
+      {
+        "src": "/news/img/2026-12-09-eia-in-state-refineries-supply-most-of-alaska-s-transportati-card.jpg",
+        "width": 1200,
+        "height": 675,
+        "alt": "EIA: In-state refineries supply most of Alaska's transportation fuels",
+        "caption": "",
+        "creditLabel": "Graphic:",
+        "creditName": "Dar Al Rimal",
+        "creditUrl": ""
+      }
+    ],
+    "cardImage": "/news/img/2026-12-09-eia-in-state-refineries-supply-most-of-alaska-s-transportati-card.jpg",
+    "cardImageAlt": "EIA: In-state refineries supply most of Alaska's transportation fuels",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  "article": {
+    "headline": "EIA: In-state refineries supply most of Alaska's transportation fuels",
+    "summary": "Most transportation fuel used in Alaska comes from refineries within the state, with marine cargoes from Washington and California and imports from Canada adding supply, according to the EIA.",
+    "paragraphs": [
+      "Refineries located in Alaska provide the bulk of the transportation fuels consumed in the state, according to an analysis published on 9 December 2026 by the U.S. Energy Information Administration (EIA). The agency said these refineries move their products to customers by pipeline, rail, truck and marine vessel.",
+      "In-state output is supplemented by fuel delivered by sea from Washington and California, as well as by imports from Canada, the EIA said.",
+      "The agency described a market shaped by Alaska's large size, subarctic climate and difficult terrain. Jet fuel demand is especially strong because air travel is needed to link remote communities. Demand for distillates, which include diesel, is supported by oil production and other resource extraction, and by marine transport, which the EIA said is central to moving people and goods around the state.",
+      "Despite its isolation, Alaska produces a large volume of crude oil relative to other PADD 5 states, the EIA noted, with the North Slope home to some of the largest conventional oil fields in North America. North Slope production is gathered at Prudhoe Bay on the northern coast, where two refineries make diesel used directly in field operations.",
+      "The rest of the crude is sent south through the Trans-Alaska Pipeline System (TAPS) to the Fairbanks refinery. Remaining volumes continue to Valdez, where they are either processed at the Petro Star Valdez refinery or loaded onto tankers bound for other West Coast refineries.",
+      "The EIA said further detail on fuel supply, consumption, distribution and refined product infrastructure in Alaska and the wider West Coast region is set out in its recently released West Coast Transportation Fuels Markets report."
+    ],
+    "key_figures": [],
+    "tag": "Supply"
+  }
+}

@@ -1,5 +1,25 @@
 [
   {
+    "slug": "2026-12-09-eia-in-state-refineries-supply-most-of-alaska-s-transportati",
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-09T17:22:51.948Z",
+    "headline": "EIA: In-state refineries supply most of Alaska's transportation fuels",
+    "summary": "Most transportation fuel used in Alaska comes from refineries within the state, with marine cargoes from Washington and California and imports from Canada adding supply, according to the EIA.",
+    "tag": "Supply",
+    "url": "/news/2026-12-09-eia-in-state-refineries-supply-most-of-alaska-s-transportati",
+    "region": "US",
+    "sourceId": "us-eia-today",
+    "source": {
+      "name": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "published": "2026-12-09"
+    },
+    "cardImage": "/news/img/2026-12-09-eia-in-state-refineries-supply-most-of-alaska-s-transportati-card.jpg",
+    "cardImageAlt": "EIA: In-state refineries supply most of Alaska's transportation fuels",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  {
     "slug": "2026-12-08-china-cuts-crude-imports-15-1-as-domestic-output-hits-record",
     "date": "2026-12-08",
     "publishedAt": "2026-12-08T03:30:28.560Z",

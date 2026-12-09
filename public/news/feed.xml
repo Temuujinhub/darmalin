@@ -6,12 +6,20 @@
     <atom:link href="https://dar-rimal.ae/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily brief on crude oil, diesel and refined products: prices, supply and policy from official and primary sources.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:30:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:22:51 GMT</lastBuildDate>
     <image>
       <url>https://dar-rimal.ae/img/logo-512.png</url>
       <title>Dar Al Rimal: daily fuel market news</title>
       <link>https://dar-rimal.ae/news/</link>
     </image>
+    <item>
+      <title>EIA: In-state refineries supply most of Alaska&apos;s transportation fuels</title>
+      <link>https://dar-rimal.ae/news/2026-12-09-eia-in-state-refineries-supply-most-of-alaska-s-transportati</link>
+      <guid isPermaLink="true">https://dar-rimal.ae/news/2026-12-09-eia-in-state-refineries-supply-most-of-alaska-s-transportati</guid>
+      <pubDate>Wed, 09 Dec 2026 17:22:51 GMT</pubDate>
+      <category>Supply</category>
+      <description>Most transportation fuel used in Alaska comes from refineries within the state, with marine cargoes from Washington and California and imports from Canada adding supply, according to the EIA.</description>
+    </item>
     <item>
       <title>China cuts crude imports 15.1% as domestic output hits records amid Hormuz disruption</title>
       <link>https://dar-rimal.ae/news/2026-12-08-china-cuts-crude-imports-15-1-as-domestic-output-hits-record</link>
