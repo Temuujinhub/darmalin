@@ -1,0 +1,52 @@
+{
+  "entry": {
+    "slug": "2026-12-10-eia-arizona-with-no-refineries-relies-on-pipeline-fuel-from",
+    "date": "2026-12-10",
+    "publishedAt": "2026-12-10T03:30:30.734Z",
+    "headline": "EIA: Arizona, with no refineries, relies on pipeline fuel from California, Texas, New Mexico",
+    "summary": "Arizona is the only PADD 5 state without an operating refinery and depends on pipeline deliveries of fuel from Southern California, New Mexico and Texas, according to the EIA.",
+    "tag": "Supply",
+    "url": "/news/2026-12-10-eia-arizona-with-no-refineries-relies-on-pipeline-fuel-from",
+    "region": "US",
+    "sourceId": "us-eia-today",
+    "source": {
+      "name": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+      "published": "2026-12-08"
+    },
+    "images": [
+      {
+        "src": "/news/img/2026-12-10-eia-arizona-with-no-refineries-relies-on-pipeline-fuel-from-card.jpg",
+        "width": 1200,
+        "height": 675,
+        "alt": "EIA: Arizona, with no refineries, relies on pipeline fuel from California, Texas, New Mexico",
+        "caption": "",
+        "creditLabel": "Graphic:",
+        "creditName": "Dar Al Rimal",
+        "creditUrl": ""
+      }
+    ],
+    "cardImage": "/news/img/2026-12-10-eia-arizona-with-no-refineries-relies-on-pipeline-fuel-from-card.jpg",
+    "cardImageAlt": "EIA: Arizona, with no refineries, relies on pipeline fuel from California, Texas, New Mexico",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  "article": {
+    "headline": "EIA: Arizona, with no refineries, relies on pipeline fuel from California, Texas, New Mexico",
+    "summary": "Arizona is the only PADD 5 state without an operating refinery and depends on pipeline deliveries of fuel from Southern California, New Mexico and Texas, according to the EIA.",
+    "paragraphs": [
+      "Arizona, one of the fastest-growing US states by population, has no operating petroleum refineries and relies entirely on refined products delivered by pipeline from Southern California, New Mexico and Texas, the US Energy Information Administration (EIA) said. It is the only state in PADD 5, the West Coast region, without a working refinery.",
+      "According to the EIA, more than half of the gasoline consumed in Arizona comes from PADD 3 refineries, including those in Texas and New Mexico, with the rest estimated to come mainly from Southern California refiners. The agency estimates that in 2024 Arizona had the highest per-capita gasoline consumption of any PADD 5 state, supported by the state's economic growth. Most of Arizona's distillate fuel oil and jet fuel supplies are sourced from California refiners.",
+      "Most refined product shipments reach the state through the Kinder Morgan West Line and the Kinder Morgan East Line, both part of the Santa Fe Pacific Pipeline system. The EIA said California's large role in supplying Arizona leaves the state, like Nevada, exposed to refinery outages and supply disruptions in California, particularly in western Arizona. Unplanned maintenance or refinery closures in California can disrupt supply and may contribute to short-term retail volatility and price spikes.",
+      "Proposed pipeline projects, including the Western Gateway project, could bring refined products from the Midwest and Gulf Coast to Arizona and ease supply risks following refinery closures in California, the EIA said. Under the project, reversals along the Kinder Morgan West Line would allow shipments to continue to Kinder Morgan's terminal at Colton, California, reversing the current California-to-Arizona flow.",
+      "The EIA added that Arizona had the second-lowest average wholesale fuel prices and the second-lowest taxes in PADD 5. Combined state and federal fuel taxes averaged 38 cents per gallon in 2024, compared with a national average of 58 cents per gallon. The analysis draws on the agency's recently released West Coast Transportation Fuels Markets report."
+    ],
+    "key_figures": [
+      "Arizona operating refineries: 0 (only PADD 5 state)",
+      "Gasoline from PADD 3 refineries: more than half of Arizona consumption",
+      "Arizona combined state and federal fuel taxes: 38 cents/gallon, 2024",
+      "US national average fuel taxes: 58 cents/gallon, 2024"
+    ],
+    "tag": "Supply"
+  }
+}

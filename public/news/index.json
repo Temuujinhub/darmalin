@@ -1,5 +1,25 @@
 [
   {
+    "slug": "2026-12-10-eia-arizona-with-no-refineries-relies-on-pipeline-fuel-from",
+    "date": "2026-12-10",
+    "publishedAt": "2026-12-10T03:30:30.734Z",
+    "headline": "EIA: Arizona, with no refineries, relies on pipeline fuel from California, Texas, New Mexico",
+    "summary": "Arizona is the only PADD 5 state without an operating refinery and depends on pipeline deliveries of fuel from Southern California, New Mexico and Texas, according to the EIA.",
+    "tag": "Supply",
+    "url": "/news/2026-12-10-eia-arizona-with-no-refineries-relies-on-pipeline-fuel-from",
+    "region": "US",
+    "sourceId": "us-eia-today",
+    "source": {
+      "name": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+      "published": "2026-12-08"
+    },
+    "cardImage": "/news/img/2026-12-10-eia-arizona-with-no-refineries-relies-on-pipeline-fuel-from-card.jpg",
+    "cardImageAlt": "EIA: Arizona, with no refineries, relies on pipeline fuel from California, Texas, New Mexico",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  {
     "slug": "2026-12-09-eia-in-state-refineries-supply-most-of-alaska-s-transportati",
     "date": "2026-12-09",
     "publishedAt": "2026-12-09T17:22:51.948Z",

@@ -6,12 +6,20 @@
     <atom:link href="https://dar-rimal.ae/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily brief on crude oil, diesel and refined products: prices, supply and policy from official and primary sources.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:22:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:30:30 GMT</lastBuildDate>
     <image>
       <url>https://dar-rimal.ae/img/logo-512.png</url>
       <title>Dar Al Rimal: daily fuel market news</title>
       <link>https://dar-rimal.ae/news/</link>
     </image>
+    <item>
+      <title>EIA: Arizona, with no refineries, relies on pipeline fuel from California, Texas, New Mexico</title>
+      <link>https://dar-rimal.ae/news/2026-12-10-eia-arizona-with-no-refineries-relies-on-pipeline-fuel-from</link>
+      <guid isPermaLink="true">https://dar-rimal.ae/news/2026-12-10-eia-arizona-with-no-refineries-relies-on-pipeline-fuel-from</guid>
+      <pubDate>Thu, 10 Dec 2026 03:30:30 GMT</pubDate>
+      <category>Supply</category>
+      <description>Arizona is the only PADD 5 state without an operating refinery and depends on pipeline deliveries of fuel from Southern California, New Mexico and Texas, according to the EIA.</description>
+    </item>
     <item>
       <title>EIA: In-state refineries supply most of Alaska&apos;s transportation fuels</title>
       <link>https://dar-rimal.ae/news/2026-12-09-eia-in-state-refineries-supply-most-of-alaska-s-transportati</link>
