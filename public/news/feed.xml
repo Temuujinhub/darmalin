@@ -6,12 +6,20 @@
     <atom:link href="https://dar-rimal.ae/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily brief on crude oil, diesel and refined products: prices, supply and policy from official and primary sources.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:30:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:30:35 GMT</lastBuildDate>
     <image>
       <url>https://dar-rimal.ae/img/logo-512.png</url>
       <title>Dar Al Rimal: daily fuel market news</title>
       <link>https://dar-rimal.ae/news/</link>
     </image>
+    <item>
+      <title>Novak says OPEC+ core value is easing crises and preventing oil market imbalances</title>
+      <link>https://dar-rimal.ae/news/2026-12-11-novak-says-opec-core-value-is-easing-crises-and-preventing-o</link>
+      <guid isPermaLink="true">https://dar-rimal.ae/news/2026-12-11-novak-says-opec-core-value-is-easing-crises-and-preventing-o</guid>
+      <pubDate>Fri, 11 Dec 2026 03:30:35 GMT</pubDate>
+      <category>Policy</category>
+      <description>Russian Deputy Prime Minister Alexander Novak said in a TASS column marking ten years of OPEC+ that the group&apos;s main value is softening crises and preventing prolonged oil market imbalances.</description>
+    </item>
     <item>
       <title>EIA: Arizona, with no refineries, relies on pipeline fuel from California, Texas, New Mexico</title>
       <link>https://dar-rimal.ae/news/2026-12-10-eia-arizona-with-no-refineries-relies-on-pipeline-fuel-from</link>
