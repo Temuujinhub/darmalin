@@ -6,12 +6,20 @@
     <atom:link href="https://dar-rimal.ae/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily brief on crude oil, diesel and refined products: prices, supply and policy from official and primary sources.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:30:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:30:31 GMT</lastBuildDate>
     <image>
       <url>https://dar-rimal.ae/img/logo-512.png</url>
       <title>Dar Al Rimal: daily fuel market news</title>
       <link>https://dar-rimal.ae/news/</link>
     </image>
+    <item>
+      <title>China cuts gasoline and diesel prices by 275 and 270 yuan a tonne from 24 December</title>
+      <link>https://dar-rimal.ae/news/2026-12-25-china-cuts-gasoline-and-diesel-prices-by-275-and-270-yuan-a</link>
+      <guid isPermaLink="true">https://dar-rimal.ae/news/2026-12-25-china-cuts-gasoline-and-diesel-prices-by-275-and-270-yuan-a</guid>
+      <pubDate>Fri, 25 Dec 2026 03:30:31 GMT</pubDate>
+      <category>Prices</category>
+      <description>NDRC said domestic gasoline and diesel prices will be lowered by 275 yuan and 270 yuan per tonne respectively from 24:00 on 24 December.</description>
+    </item>
     <item>
       <title>Novak says OPEC+ core value is easing crises and preventing oil market imbalances</title>
       <link>https://dar-rimal.ae/news/2026-12-11-novak-says-opec-core-value-is-easing-crises-and-preventing-o</link>

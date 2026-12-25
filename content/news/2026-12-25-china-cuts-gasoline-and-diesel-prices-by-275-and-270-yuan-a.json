@@ -1,0 +1,51 @@
+{
+  "entry": {
+    "slug": "2026-12-25-china-cuts-gasoline-and-diesel-prices-by-275-and-270-yuan-a",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T03:30:31.272Z",
+    "headline": "China cuts gasoline and diesel prices by 275 and 270 yuan a tonne from 24 December",
+    "summary": "NDRC said domestic gasoline and diesel prices will be lowered by 275 yuan and 270 yuan per tonne respectively from 24:00 on 24 December.",
+    "tag": "Prices",
+    "url": "/news/2026-12-25-china-cuts-gasoline-and-diesel-prices-by-275-and-270-yuan-a",
+    "region": "CN",
+    "sourceId": "cn-ndrc",
+    "source": {
+      "name": "National Development and Reform Commission of China (NDRC)",
+      "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html",
+      "published": "2026-12-24"
+    },
+    "images": [
+      {
+        "src": "/news/img/2026-12-25-china-cuts-gasoline-and-diesel-prices-by-275-and-270-yuan-a-card.jpg",
+        "width": 1200,
+        "height": 675,
+        "alt": "China cuts gasoline and diesel prices by 275 and 270 yuan a tonne from 24 December",
+        "caption": "",
+        "creditLabel": "Graphic:",
+        "creditName": "Dar Al Rimal",
+        "creditUrl": ""
+      }
+    ],
+    "cardImage": "/news/img/2026-12-25-china-cuts-gasoline-and-diesel-prices-by-275-and-270-yuan-a-card.jpg",
+    "cardImageAlt": "China cuts gasoline and diesel prices by 275 and 270 yuan a tonne from 24 December",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  "article": {
+    "headline": "China cuts gasoline and diesel prices by 275 and 270 yuan a tonne from 24 December",
+    "summary": "NDRC said domestic gasoline and diesel prices will be lowered by 275 yuan and 270 yuan per tonne respectively from 24:00 on 24 December.",
+    "paragraphs": [
+      "China's National Development and Reform Commission (NDRC) has announced a reduction in domestic retail prices for gasoline and diesel, effective from 24:00 on 24 December 2026.",
+      "According to the NDRC, prices for standard-grade gasoline will fall by 275 yuan per tonne, and prices for standard-grade diesel will fall by 270 yuan per tonne.",
+      "The commission said international crude oil prices had fluctuated sharply since the previous domestic price adjustment. It added that the average price over the 10 working days before this adjustment was lower than the average over the 10 working days before the last one. That comparison is the basis for the downward revision under China's fuel pricing mechanism.",
+      "The NDRC instructed PetroChina, Sinopec, CNOOC and other crude oil processing companies to organise refined product output and distribution properly. It said they must ensure stable market supply and strictly follow the state's pricing policy.",
+      "Local authorities were told to step up market supervision and inspections and to deal severely with any failure to apply the state price policy, in order to maintain normal market order. The commission said consumers can report pricing violations through the 12315 platform.",
+      "The announcement was accompanied by a list of maximum retail prices for gasoline and diesel in each province, autonomous region and municipality, as well as in major central cities."
+    ],
+    "key_figures": [
+      "Gasoline (standard grade): -275 yuan/tonne, from 24:00 on 24 December 2026",
+      "Diesel (standard grade): -270 yuan/tonne, from 24:00 on 24 December 2026"
+    ],
+    "tag": "Prices"
+  }
+}
