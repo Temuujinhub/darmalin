@@ -6,12 +6,20 @@
     <atom:link href="https://dar-rimal.ae/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily brief on crude oil, diesel and refined products: prices, supply and policy from official and primary sources.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:30:31 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:22:02 GMT</lastBuildDate>
     <image>
       <url>https://dar-rimal.ae/img/logo-512.png</url>
       <title>Dar Al Rimal: daily fuel market news</title>
       <link>https://dar-rimal.ae/news/</link>
     </image>
+    <item>
+      <title>EIA: seaborne diesel exports recover after Middle East and Russia supply disruptions</title>
+      <link>https://dar-rimal.ae/news/2026-12-27-eia-seaborne-diesel-exports-recover-after-middle-east-and-ru</link>
+      <guid isPermaLink="true">https://dar-rimal.ae/news/2026-12-27-eia-seaborne-diesel-exports-recover-after-middle-east-and-ru</guid>
+      <pubDate>Sun, 27 Dec 2026 13:22:02 GMT</pubDate>
+      <category>Trade</category>
+      <description>Global seaborne diesel flows rose in October and November, the EIA said, after disruptions in the Middle East and Russia kept flows 11% lower from March to September than a year earlier.</description>
+    </item>
     <item>
       <title>China cuts gasoline and diesel prices by 275 and 270 yuan a tonne from 24 December</title>
       <link>https://dar-rimal.ae/news/2026-12-25-china-cuts-gasoline-and-diesel-prices-by-275-and-270-yuan-a</link>

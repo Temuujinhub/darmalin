@@ -1,0 +1,52 @@
+{
+  "entry": {
+    "slug": "2026-12-27-eia-seaborne-diesel-exports-recover-after-middle-east-and-ru",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T13:22:02.901Z",
+    "headline": "EIA: seaborne diesel exports recover after Middle East and Russia supply disruptions",
+    "summary": "Global seaborne diesel flows rose in October and November, the EIA said, after disruptions in the Middle East and Russia kept flows 11% lower from March to September than a year earlier.",
+    "tag": "Trade",
+    "url": "/news/2026-12-27-eia-seaborne-diesel-exports-recover-after-middle-east-and-ru",
+    "region": "US",
+    "sourceId": "us-eia-today",
+    "source": {
+      "name": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+      "published": "2026-12-17"
+    },
+    "images": [
+      {
+        "src": "/news/img/2026-12-27-eia-seaborne-diesel-exports-recover-after-middle-east-and-ru-card.jpg",
+        "width": 1200,
+        "height": 675,
+        "alt": "EIA: seaborne diesel exports recover after Middle East and Russia supply disruptions",
+        "caption": "",
+        "creditLabel": "Graphic:",
+        "creditName": "Dar Al Rimal",
+        "creditUrl": ""
+      }
+    ],
+    "cardImage": "/news/img/2026-12-27-eia-seaborne-diesel-exports-recover-after-middle-east-and-ru-card.jpg",
+    "cardImageAlt": "EIA: seaborne diesel exports recover after Middle East and Russia supply disruptions",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  "article": {
+    "headline": "EIA: seaborne diesel exports recover after Middle East and Russia supply disruptions",
+    "summary": "Global seaborne diesel flows rose in October and November, the EIA said, after disruptions in the Middle East and Russia kept flows 11% lower from March to September than a year earlier.",
+    "paragraphs": [
+      "Global seaborne diesel flows increased in October and November, according to the U.S. Energy Information Administration (EIA). Disruptions in the Middle East and Russia had kept flows 11% lower from March to September than in the same period of 2025. Exports hit their lowest level of the year in June, when refinery diesel output in both regions fell.",
+      "The EIA said Middle East refineries are running at low utilisation because of attacks in the conflict with Iran and shipping constraints through the Strait of Hormuz. Based on EIA analysis of Vortexa data, diesel flows through the Strait averaged 840,000 b/d in 2025, mainly from Saudi Arabia, the United Arab Emirates and Kuwait. From March through November this year, southbound flows averaged 220,000 b/d, 620,000 b/d less than a year earlier. They fell to 40,000 b/d in March and recovered to 450,000 b/d in November.",
+      "Russia, the second-largest seaborne diesel exporter in 2025 at 900,000 b/d, averaged 470,000 b/d between March and November 2026, as Ukrainian drone attacks cut refinery runs. Moscow began curbing refined product exports in July, and seaborne diesel shipments fell below 170,000 b/d in September. They rose to 410,000 b/d in November after some exemptions to the export bans were passed in October.",
+      "Higher exports from the United States and China partly offset the losses. U.S. exports reached 1.4 million b/d between March and November, 22% (260,000 b/d) more than a year earlier. Chinese exports, which averaged 150,000 b/d in 2025, climbed to 380,000 b/d in August and 450,000 b/d in September. They then fell below 300,000 b/d in October and November after Beijing curbed product exports. Refiners elsewhere also shipped more diesel after prices spiked in September and October. The EIA linked the large year-on-year rise in October partly to heavy maintenance in Belgium and the Netherlands in October 2025 and to new EU sanctions on buying and processing Russian crude.",
+      "Further supply could come from strategic stocks, the EIA said. On 15 October the International Energy Agency announced that its members would deliver their remaining committed oil volumes, some of them diesel. In November the United States agreed to release 300,000 barrels of home heating oil. In its Short-Term Energy Outlook, the EIA expects the global diesel market to become more balanced and U.S. diesel net exports and refining margins to decrease in 2027."
+    ],
+    "key_figures": [
+      "Hormuz southbound diesel flows: 220,000 b/d avg, March–November 2026 (840,000 b/d in 2025)",
+      "Russia seaborne diesel exports: 470,000 b/d avg, March–November 2026 (900,000 b/d in 2025)",
+      "U.S. diesel exports: 1.4 million b/d, March–November 2026, +22% y/y",
+      "U.S. heating oil release: 300,000 barrels, agreed November"
+    ],
+    "tag": "Trade"
+  }
+}
