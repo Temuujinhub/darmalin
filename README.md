@@ -61,7 +61,7 @@ After editing the script later: Deploy → Manage deployments → Edit → Versi
 
 The daily fuel market news on the Media page is published automatically by the bot in
 [Temuujinhub/twitter-tech-bot](https://github.com/Temuujinhub/twitter-tech-bot) (`src/website/`,
-on its own Cloudflare Worker). Once a day it picks an oil/fuel story from official and
+on its own server). Once a day it picks an oil/fuel story from official and
 primary sources (government agencies, exchanges, state news agencies), has Claude write a short English
 article that names and links the source, and commits to this repository:
 
