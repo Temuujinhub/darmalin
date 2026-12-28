@@ -6,12 +6,20 @@
     <atom:link href="https://dar-rimal.ae/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily brief on crude oil, diesel and refined products: prices, supply and policy from official and primary sources.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:22:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:30:15 GMT</lastBuildDate>
     <image>
       <url>https://dar-rimal.ae/img/logo-512.png</url>
       <title>Dar Al Rimal: daily fuel market news</title>
       <link>https://dar-rimal.ae/news/</link>
     </image>
+    <item>
+      <title>Tes Petroleum commissions 10,000 cubic metre fuel storage facility in Darkhan, Mongolia</title>
+      <link>https://dar-rimal.ae/news/2026-12-28-tes-petroleum-commissions-10-000-cubic-metre-fuel-storage-fa</link>
+      <guid isPermaLink="true">https://dar-rimal.ae/news/2026-12-28-tes-petroleum-commissions-10-000-cubic-metre-fuel-storage-fa</guid>
+      <pubDate>Mon, 28 Dec 2026 03:30:15 GMT</pubDate>
+      <category>Supply</category>
+      <description>Tes Petroleum LLC has opened a 10,000 cubic metre fuel storage facility in Darkhan, enough to cover about 50 days of the city&apos;s fuel demand, MONTSAME reported.</description>
+    </item>
     <item>
       <title>EIA: seaborne diesel exports recover after Middle East and Russia supply disruptions</title>
       <link>https://dar-rimal.ae/news/2026-12-27-eia-seaborne-diesel-exports-recover-after-middle-east-and-ru</link>
