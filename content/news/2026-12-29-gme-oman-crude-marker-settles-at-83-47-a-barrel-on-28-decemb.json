@@ -1,0 +1,51 @@
+{
+  "entry": {
+    "slug": "2026-12-29-gme-oman-crude-marker-settles-at-83-47-a-barrel-on-28-decemb",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T03:30:16.951Z",
+    "headline": "GME Oman crude marker settles at $83.47 a barrel on 28 December",
+    "summary": "The Gulf Mercantile Exchange's official Oman crude futures marker price stood at $83.47 a barrel on 28 December, down $0.30 from five trading days earlier.",
+    "tag": "Prices",
+    "url": "/news/2026-12-29-gme-oman-crude-marker-settles-at-83-47-a-barrel-on-28-decemb",
+    "region": "GULF",
+    "sourceId": "gulf-gme-marker",
+    "source": {
+      "name": "Gulf Mercantile Exchange (GME)",
+      "url": "https://www.gulfmerc.com/?week=2026-W53",
+      "published": "2026-12-28"
+    },
+    "images": [
+      {
+        "src": "/news/img/2026-12-29-gme-oman-crude-marker-settles-at-83-47-a-barrel-on-28-decemb-chart.jpg",
+        "width": 1200,
+        "height": 675,
+        "alt": "Oman crude (GME OQD) marker, USD/bbl",
+        "caption": "Oman crude (GME OQD) marker, USD/bbl",
+        "creditLabel": "Chart:",
+        "creditName": "Dar Al Rimal",
+        "creditUrl": ""
+      }
+    ],
+    "cardImage": "/news/img/2026-12-29-gme-oman-crude-marker-settles-at-83-47-a-barrel-on-28-decemb-chart.jpg",
+    "cardImageAlt": "Oman crude (GME OQD) marker, USD/bbl",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  "article": {
+    "headline": "GME Oman crude marker settles at $83.47 a barrel on 28 December",
+    "summary": "The Gulf Mercantile Exchange's official Oman crude futures marker price stood at $83.47 a barrel on 28 December, down $0.30 from five trading days earlier.",
+    "paragraphs": [
+      "The official Daily Marker Price for Oman crude oil futures (OQD) on the Gulf Mercantile Exchange (GME) was $83.47 a barrel on 28 December 2026, according to the Dubai-based exchange, formerly known as the Dubai Mercantile Exchange.",
+      "The marker was $0.30 lower than its level five trading days earlier, on 18 December. Over that week, prices climbed to their strongest levels of the second half of December in the sessions around 22 and 23 December, before easing on 24 December and recovering part of that loss in the latest session.",
+      "Across the 30 trading days since 16 November, the benchmark ranged between a high of $92.54 a barrel, recorded on 16 November, and a low of $79.22 a barrel on 14 December. The period was marked by a broad decline from mid-November into mid-December, followed by a sharp rebound on 17 December that lifted the marker back above the low-to-mid $80s, where it has largely remained since.",
+      "The GME publishes the Daily Marker Price as the official daily settlement reference for its Oman crude futures contract, quoted in US dollars per barrel."
+    ],
+    "key_figures": [
+      "Oman crude (GME OQD) marker: $83.47/bbl, 28 December 2026",
+      "Weekly change: -$0.30/bbl (-0.4%) vs 18 December",
+      "30-day high: $92.54/bbl, 16 November",
+      "30-day low: $79.22/bbl, 14 December"
+    ],
+    "tag": "Prices"
+  }
+}

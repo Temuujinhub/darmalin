@@ -6,12 +6,20 @@
     <atom:link href="https://dar-rimal.ae/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily brief on crude oil, diesel and refined products: prices, supply and policy from official and primary sources.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 03:30:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:30:16 GMT</lastBuildDate>
     <image>
       <url>https://dar-rimal.ae/img/logo-512.png</url>
       <title>Dar Al Rimal: daily fuel market news</title>
       <link>https://dar-rimal.ae/news/</link>
     </image>
+    <item>
+      <title>GME Oman crude marker settles at $83.47 a barrel on 28 December</title>
+      <link>https://dar-rimal.ae/news/2026-12-29-gme-oman-crude-marker-settles-at-83-47-a-barrel-on-28-decemb</link>
+      <guid isPermaLink="true">https://dar-rimal.ae/news/2026-12-29-gme-oman-crude-marker-settles-at-83-47-a-barrel-on-28-decemb</guid>
+      <pubDate>Tue, 29 Dec 2026 03:30:16 GMT</pubDate>
+      <category>Prices</category>
+      <description>The Gulf Mercantile Exchange&apos;s official Oman crude futures marker price stood at $83.47 a barrel on 28 December, down $0.30 from five trading days earlier.</description>
+    </item>
     <item>
       <title>Tes Petroleum commissions 10,000 cubic metre fuel storage facility in Darkhan, Mongolia</title>
       <link>https://dar-rimal.ae/news/2026-12-28-tes-petroleum-commissions-10-000-cubic-metre-fuel-storage-fa</link>
