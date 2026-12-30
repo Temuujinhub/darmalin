@@ -1,0 +1,52 @@
+{
+  "entry": {
+    "slug": "2026-12-30-brent-falls-below-87-a-barrel-on-ice-for-first-time-since-17",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T03:30:14.164Z",
+    "headline": "Brent falls below $87 a barrel on ICE for first time since 17 December",
+    "summary": "February 2027 Brent futures on London's ICE fell to $86.54 a barrel early on 30 December, below $87 for the first time since 17 December, TASS reported.",
+    "tag": "Prices",
+    "url": "/news/2026-12-30-brent-falls-below-87-a-barrel-on-ice-for-first-time-since-17",
+    "region": "RU",
+    "sourceId": "ru-tass",
+    "source": {
+      "name": "TASS",
+      "url": "https://tass.com/economy/2243155",
+      "published": "2026-12-30"
+    },
+    "images": [
+      {
+        "src": "/news/img/2026-12-30-brent-falls-below-87-a-barrel-on-ice-for-first-time-since-17-card.jpg",
+        "width": 1200,
+        "height": 675,
+        "alt": "Brent falls below $87 a barrel on ICE for first time since 17 December",
+        "caption": "",
+        "creditLabel": "Graphic:",
+        "creditName": "Dar Al Rimal",
+        "creditUrl": ""
+      }
+    ],
+    "cardImage": "/news/img/2026-12-30-brent-falls-below-87-a-barrel-on-ice-for-first-time-since-17-card.jpg",
+    "cardImageAlt": "Brent falls below $87 a barrel on ICE for first time since 17 December",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  "article": {
+    "headline": "Brent falls below $87 a barrel on ICE for first time since 17 December",
+    "summary": "February 2027 Brent futures on London's ICE fell to $86.54 a barrel early on 30 December, below $87 for the first time since 17 December, TASS reported.",
+    "paragraphs": [
+      "Brent crude futures for February 2027 delivery on London's ICE slipped below $87 a barrel in early trading on 30 December, the first time the contract has traded under that level since 17 December 2026, according to trade data cited by TASS.",
+      "At 1:00 a.m. GMT (4:00 a.m. Moscow time), the front-month Brent contract was down 0.68% at $86.59 a barrel, the Russian news agency reported. The decline extended over the following minutes, and by 1:05 a.m. GMT (4:05 a.m. Moscow time) Brent was trading 0.73% lower at $86.54 a barrel.",
+      "The US benchmark saw a steeper percentage drop in the same session. TASS said West Texas Intermediate (WTI) futures for February 2027 delivery were down 1.83% at $78.43 a barrel.",
+      "The moves came during the Asian trading session, when volumes are typically thinner than in European and US hours. The figures reported by TASS reflect early-session levels for the February 2027 contracts of both benchmarks on 30 December, which fall in the final days of the 2026 trading year.",
+      "Brent, traded on ICE in London, and WTI are the two main global crude price benchmarks, and both contracts referenced in the report are for delivery in February 2027."
+    ],
+    "key_figures": [
+      "Brent Feb 2027 futures: $86.54/bbl, -0.73% (1:05 GMT, 30 December)",
+      "Brent Feb 2027 futures: $86.59/bbl, -0.68% (1:00 GMT, 30 December)",
+      "WTI Feb 2027 futures: $78.43/bbl, -1.83%",
+      "Brent below $87 for first time since 17 December 2026"
+    ],
+    "tag": "Prices"
+  }
+}

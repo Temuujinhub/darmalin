@@ -6,12 +6,20 @@
     <atom:link href="https://dar-rimal.ae/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily brief on crude oil, diesel and refined products: prices, supply and policy from official and primary sources.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:30:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:30:14 GMT</lastBuildDate>
     <image>
       <url>https://dar-rimal.ae/img/logo-512.png</url>
       <title>Dar Al Rimal: daily fuel market news</title>
       <link>https://dar-rimal.ae/news/</link>
     </image>
+    <item>
+      <title>Brent falls below $87 a barrel on ICE for first time since 17 December</title>
+      <link>https://dar-rimal.ae/news/2026-12-30-brent-falls-below-87-a-barrel-on-ice-for-first-time-since-17</link>
+      <guid isPermaLink="true">https://dar-rimal.ae/news/2026-12-30-brent-falls-below-87-a-barrel-on-ice-for-first-time-since-17</guid>
+      <pubDate>Wed, 30 Dec 2026 03:30:14 GMT</pubDate>
+      <category>Prices</category>
+      <description>February 2027 Brent futures on London&apos;s ICE fell to $86.54 a barrel early on 30 December, below $87 for the first time since 17 December, TASS reported.</description>
+    </item>
     <item>
       <title>GME Oman crude marker settles at $83.47 a barrel on 28 December</title>
       <link>https://dar-rimal.ae/news/2026-12-29-gme-oman-crude-marker-settles-at-83-47-a-barrel-on-28-decemb</link>

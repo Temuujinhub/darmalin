@@ -1,5 +1,25 @@
 [
   {
+    "slug": "2026-12-30-brent-falls-below-87-a-barrel-on-ice-for-first-time-since-17",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T03:30:14.164Z",
+    "headline": "Brent falls below $87 a barrel on ICE for first time since 17 December",
+    "summary": "February 2027 Brent futures on London's ICE fell to $86.54 a barrel early on 30 December, below $87 for the first time since 17 December, TASS reported.",
+    "tag": "Prices",
+    "url": "/news/2026-12-30-brent-falls-below-87-a-barrel-on-ice-for-first-time-since-17",
+    "region": "RU",
+    "sourceId": "ru-tass",
+    "source": {
+      "name": "TASS",
+      "url": "https://tass.com/economy/2243155",
+      "published": "2026-12-30"
+    },
+    "cardImage": "/news/img/2026-12-30-brent-falls-below-87-a-barrel-on-ice-for-first-time-since-17-card.jpg",
+    "cardImageAlt": "Brent falls below $87 a barrel on ICE for first time since 17 December",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  {
     "slug": "2026-12-29-gme-oman-crude-marker-settles-at-83-47-a-barrel-on-28-decemb",
     "date": "2026-12-29",
     "publishedAt": "2026-12-29T03:30:16.951Z",
