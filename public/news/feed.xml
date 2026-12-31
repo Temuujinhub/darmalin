@@ -6,12 +6,20 @@
     <atom:link href="https://dar-rimal.ae/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A daily brief on crude oil, diesel and refined products: prices, supply and policy from official and primary sources.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:30:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:30:14 GMT</lastBuildDate>
     <image>
       <url>https://dar-rimal.ae/img/logo-512.png</url>
       <title>Dar Al Rimal: daily fuel market news</title>
       <link>https://dar-rimal.ae/news/</link>
     </image>
+    <item>
+      <title>Hormuz bypass crude exports more than double to 5.5 million b/d, EIA says</title>
+      <link>https://dar-rimal.ae/news/2026-12-31-hormuz-bypass-crude-exports-more-than-double-to-5-5-million</link>
+      <guid isPermaLink="true">https://dar-rimal.ae/news/2026-12-31-hormuz-bypass-crude-exports-more-than-double-to-5-5-million</guid>
+      <pubDate>Thu, 31 Dec 2026 03:30:14 GMT</pubDate>
+      <category>Supply</category>
+      <description>Crude shipments from Yanbu, Fujairah and Ceyhan averaged about 5.5 million b/d from March to November 2026, up from about 2.4 million b/d in 2025, EIA said, citing Vortexa.</description>
+    </item>
     <item>
       <title>Brent falls below $87 a barrel on ICE for first time since 17 December</title>
       <link>https://dar-rimal.ae/news/2026-12-30-brent-falls-below-87-a-barrel-on-ice-for-first-time-since-17</link>

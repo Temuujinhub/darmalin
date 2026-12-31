@@ -1,0 +1,52 @@
+{
+  "entry": {
+    "slug": "2026-12-31-hormuz-bypass-crude-exports-more-than-double-to-5-5-million",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T03:30:14.084Z",
+    "headline": "Hormuz bypass crude exports more than double to 5.5 million b/d, EIA says",
+    "summary": "Crude shipments from Yanbu, Fujairah and Ceyhan averaged about 5.5 million b/d from March to November 2026, up from about 2.4 million b/d in 2025, EIA said, citing Vortexa.",
+    "tag": "Supply",
+    "url": "/news/2026-12-31-hormuz-bypass-crude-exports-more-than-double-to-5-5-million",
+    "region": "US",
+    "sourceId": "us-eia-today",
+    "source": {
+      "name": "U.S. Energy Information Administration (EIA)",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+      "published": "2026-12-30"
+    },
+    "images": [
+      {
+        "src": "/news/img/2026-12-31-hormuz-bypass-crude-exports-more-than-double-to-5-5-million-card.jpg",
+        "width": 1200,
+        "height": 675,
+        "alt": "Hormuz bypass crude exports more than double to 5.5 million b/d, EIA says",
+        "caption": "",
+        "creditLabel": "Graphic:",
+        "creditName": "Dar Al Rimal",
+        "creditUrl": ""
+      }
+    ],
+    "cardImage": "/news/img/2026-12-31-hormuz-bypass-crude-exports-more-than-double-to-5-5-million-card.jpg",
+    "cardImageAlt": "Hormuz bypass crude exports more than double to 5.5 million b/d, EIA says",
+    "cardImageWidth": 1200,
+    "cardImageHeight": 675
+  },
+  "article": {
+    "headline": "Hormuz bypass crude exports more than double to 5.5 million b/d, EIA says",
+    "summary": "Crude shipments from Yanbu, Fujairah and Ceyhan averaged about 5.5 million b/d from March to November 2026, up from about 2.4 million b/d in 2025, EIA said, citing Vortexa.",
+    "paragraphs": [
+      "Pipelines carrying Saudi, UAE and Iraqi crude oil away from the Strait of Hormuz have been key export outlets for Middle East producers since March 2026, according to the U.S. Energy Information Administration (EIA). These routes feed the ports of Yanbu in Saudi Arabia, Fujairah in the United Arab Emirates and Ceyhan in Türkiye.",
+      "Citing Vortexa data, the EIA said shipments from the three ports rose from about 2.4 million barrels per day (b/d) in 2025 to an average of about 5.5 million b/d between March and November 2026. Yanbu, supplied by Saudi Arabia's 7.0 million b/d East-West pipeline, saw loadings increase from 1.3 million b/d in 2025 to an average of 3.6 million b/d. This came despite attacks on Saudi vessels in the Red Sea and an attack on the pipeline that halted it for several weeks in September.",
+      "Fujairah exports originating from the UAE's Abu Dhabi Crude Oil Pipeline (ADCOP), which runs from the Habshan fields to the Gulf of Oman coast, climbed from 1.0 million b/d in 2025 to an average of 1.7 million b/d. Iraqi exports through Ceyhan increased from 50,000 b/d to an average of 210,000 b/d. The EIA linked this rise to the restart of the Kurdistan Oil Pipeline in late 2025 after a hiatus of more than two years, and to Iraq reopening its section of the Kirkuk-Ceyhan line in November 2026, which began moving 120,000 b/d.",
+      "The EIA said producers are working to expand bypass capacity. The UAE is building a pipeline parallel to ADCOP that will add 1.5 million b/d, with operations planned from 2027. Saudi Arabia has said it could raise East-West capacity by 3.0 million b/d by 2030. In the meantime, it could add 1.2 million b/d by early 2027 by temporarily converting a natural gas pipeline to carry oil.",
+      "According to the EIA, moving larger volumes through an expanded East-West system would also require expansion at Yanbu, whose maximum capacity is currently 5.0 million b/d. Iraq is also using trucking as a smaller-volume alternative to Hormuz. Other bypass pipeline proposals remain at a very early planning stage."
+    ],
+    "key_figures": [
+      "Bypass port crude shipments: ~5.5 million b/d, Mar–Nov 2026 (vs ~2.4 million b/d in 2025)",
+      "Yanbu crude loadings: 3.6 million b/d, Mar–Nov 2026 (vs 1.3 million b/d in 2025)",
+      "Fujairah ADCOP-origin exports: 1.7 million b/d, Mar–Nov 2026 (vs 1.0 million b/d in 2025)",
+      "Ceyhan Iraqi crude exports: 210,000 b/d, Mar–Nov 2026 (vs 50,000 b/d in 2025)"
+    ],
+    "tag": "Supply"
+  }
+}
